@@ -345,7 +345,7 @@
           h2 1.3 Minuta de vigilancia
       .row.justify-content-center.align-items-stretch.mb-2.g-0(data-aos="fade-right")
         .col-lg-7.bg-color-5.d-flex.flex-column.justify-content-center.p-4
-          p.mb-3 La <b>minuta de vigilancia</b> es un documento institucional de carácter oficial, secuencial y obligatorio mediante el cual el vigilante registra cronológicamente las actividades, novedades y hechos relevantes ocurridos durante el turno. Su importancia radica en que garantiza la <b>continuidad, trazabilidad y transparencia del servicio</b>, y respalda tanto al personal como a la organización durante auditorías, investigaciones y reconstrucciones posteriores.
+          p.mb-3 La <b>minuta de vigilancia</b> es un documento institucional de carácter oficial, secuencial y obligatorio, mediante el cual el vigilante registra cronológicamente las actividades, novedades y hechos relevantes ocurridos durante el turno. Su importancia radica en que garantiza la <b>continuidad, trazabilidad y transparencia del servicio</b>, y respalda tanto al personal como a la organización durante auditorías, investigaciones y reconstrucciones posteriores.
           p.mb-0 Este registro debe cumplir criterios de completitud, claridad e integridad para conservar su validez y constituirse en evidencia confiable ante procesos administrativos o disciplinarios.
         .col-lg-5.d-flex
           figure.mb-0.w-100
